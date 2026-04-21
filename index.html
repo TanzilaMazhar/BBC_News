@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;0,800;1,800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>BBC News</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        body {
+            cursor: pointer;
+        }
+
+        .logo {
+            height: 30px;
+            width: 120px;
+
+            margin-top: 30px;
+        }
+
+        .icon {
+            height: 20px;
+            width: 30px;
+            margin-left: 10px;
+        }
+
+        .display {
+            display: flex;
+            cursor: pointer;
+            margin-left: 30px;
+        }
+
+        .login {
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+            width: 10%;
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+
+        .login:hover {
+            display: flex;
+            align-items: center;
+            margin-left: 10px;
+            width: 10%;
+            border-bottom: 3px solid skyblue;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .vertical {
+            border-left: 1px solid black;
+            height: 30px;
+            position: absolute;
+            left: 23%;
+            margin-top: 35px;
+        }
+
+        .nav ul {
+            display: flex;
+            margin-left: 20px;
+        }
+
+        .nav ul li {
+            list-style: none;
+            margin: 40px 0px 30px 30px;
+        }
+
+        .nav ul li a {
+            text-decoration: none;
+            margin-top: 5px;
+        }
+
+        .nav ul li a:hover {
+            border-bottom: 2px solid red;
+            padding-bottom: 5px;
+            margin-top: 5px;
+        }
+
+        .ul-icon:hover {
+            text-decoration: underline;
+        }
+
+        .ellipsis-icon {
+            height: 20px;
+            width: 20px;
+            justify-content: center;
+            border-bottom: 2px solid black;
+        }
+
+        .input {
+            background-image: url(images/search.jpg);
+            background-size: 20px 20px;
+            background-position: right;
+            background-repeat: no-repeat;
+            height: 30px;
+            width: 200px;
+            margin-top: 30px;
+            margin-left: 100px;
+            display: flex;
+        }
+
+
+        /*menue-list css start*/
+        .menue-list {
+            background-color: rgb(187, 11, 11);
+        }
+
+        .menue-list h2 {
+            color: white;
+            margin-left: 20px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .menue-list ul {
+            display: flex;
+            padding-bottom: 20px;
+        }
+
+        .menue-list ul li {
+            list-style: none;
+        }
+
+        .menue-list ul li a {
+            text-decoration: none;
+            font-size: 13px;
+            color: white;
+            border-right: 1px solid white;
+            padding-right: 20px;
+            padding-left: 20px;
+        }
+
+        .menue-list ul li a:hover {
+            color: white;
+            border-right: 1px solid white;
+            padding-right: 20px;
+            padding-left: 20px;
+            text-decoration: underline;
+
+        }
+
+        /*menue-list css end*/
+
+        .display-2 {
+            display: flex;
+            margin-top: 40px;
+            cursor: pointer;
+        }
+
+        .div-1 {
+            margin-left: 20px;
+        }
+
+        .div-1 h1 {
+            font-size: 42px;
+        }
+
+        .div-1 h1:hover {
+            font-size: 42px;
+            color: red;
+            text-decoration: underline;
+        }
+
+        .div-1 p {
+            font-size: 18px;
+        }
+
+        .div-2 {
+
+            margin-left: 20px;
+        }
+
+        .div-3 {
+            margin-left: 20px;
+        }
+
+        .div-3 h2 {
+            font-size: 20px;
+            color: red;
+            margin-top: 10px;
+            text-decoration: underline;
+        }
+
+        .div-3 p {
+            font-size: 12px;
+            margin-top: 20px;
+
+        }
+
+        .div-4 {
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        .div-4-text {
+            background-color: black;
+        }
+
+        .div-4-text h3 {
+            margin-left: 30px;
+            font-size: 20px;
+            color: white;
+        }
+
+        .div-4-text p {
+            color: white;
+            margin-left: 30px;
+            font-size: 12px;
+        }
+
+        .content {
+            height: 400px;
+            width: 312px;
+            margin-left: 20px;
+
+        }
+
+        .content h2:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        .fonts {
+            display: flex;
+            margin-top: 20px;
+
+        }
+
+        .fonts p1 {
+            border-left: 1px solid black;
+            padding-left: 25px;
+        }
+
+        .fonts p1:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        .display-3 {
+            display: flex;
+            margin-top: 40px;
+            cursor: pointer;
+            margin-bottom: 40px;
+        }
+
+        .content-3 {
+            margin-left: 30px;
+            width: 240px;
+        }
+
+        .feacture-image {
+            height: 300px;
+            width: 500px;
+
+        }
+
+        .hr {
+            width: 80%;
+            margin-left: 240px;
+            border-width: 2px;
+            color: black;
+        }
+
+        .hr-text {
+            color: black;
+            font-size: 25px;
+            font-weight: 800;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="display">
+        <img src="images/bbc-logo.jpg" alt="" class="logo">
+        <div class="login">
+            <img src="images/login-icon.png" alt="" class="icon">
+            <p style="margin-left: 10px;">Sign in</p>
+        </div>
+        <div class="vertical"></div>
+        <div class="nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Sport</a></li>
+                <li><a href="#">Earth</a></li>
+                <li><a href="#">Reel</a></li>
+                <li><a href="#">Worklife</a></li>
+                <li><a href="#">Travel</a></li>
+                <li><a href="#">Culture</a></li>
+                <li><i class="fa-solid fa-ellipsis ellipsis-icon"></i></li>
+                <input type="text" class="input" placeholder="Search BBC">
+            </ul>
+        </div>
+    </nav>
+
+    <section class="menue-list">
+        <h2>News</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Israel-Gaza</a></li>
+            <li><a href="#">War in Ukraine</a></li>
+            <li><a href="#">Climate</a></li>
+            <li><a href="#">Video</a></li>
+            <li><a href="#">World</a></li>
+            <li><a href="#">Asia</a></li>
+            <li><a href="#">UK</a></li>
+            <li><a href="#">Bussiness</a></li>
+            <li><a href="#">Tech</a></li>
+            <li><a href="#">Science</a></li>
+            <li><a href="#">Entertainment & Arts</a></li>
+            <li><a href="#">Health</a></li>
+            <li><a href="#">World News TV</a></li>
+            <li><a href="#">More</a></li>
+        </ul>
+    </section>
+    <div class="display-2">
+        <div class="div-1">
+            <h1>Russia risked lives in downed plane,says Zelensky</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste quam doloribus quibusdam incidunt. Minima
+                animi
+                ut dolorem in, voluptas dignissimos!
+            </p>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">3h</p>
+                <p1>US and Canada</p1>
+            </div>
+        </div>
+        <div class="div-2">
+            <iframe width="450" height="300" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+            </iframe>
+        </div>
+        <div class="div-3">
+            <iframe width="240" height="145" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+            </iframe>
+            <h2>Man sentenced to death for Japan anime studio fire</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quaerat tempore illum est ipsum saepe
+                perferendis laboriosam neque! </p>
+        </div>
+        <div>
+            <p style="margin-right: 70px" ;>Advertisment</p>
+            <div class="div-4">
+                <div class="div-4-text">
+                    <img src="images/bbcc-logo.jpg" alt="tan" class="logo" style="margin-left: 30px;">
+                    <h3>Get the full story on the Royal family</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.consectetur adipisicing elit</p>
+                </div>
+                <center>
+                    <iframe width="250" height="140" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+                    </iframe>
+                </center>
+            </div>
+        </div>
+    </div>
+
+    <div class="display-2">
+        <div class="content">
+            <iframe width="310" height="200" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+            </iframe>
+            <h2>China warns againts exotic beauty spy traps</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum quisquam, distinctio repellat quia,
+                maxime repellendus optio
+            </p>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">9h</p>
+                <p1>Australia</p1>
+            </div>
+
+        </div>
+        <div class="content">
+            <iframe width="310" height="200" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+            </iframe>
+            <h2>China warns againts exotic beauty spy traps</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum quisquam, distinctio repellat quia,
+                maxime repellendus optio
+            </p>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">2h</p>
+                <p1>India</p1>
+            </div>
+        </div>
+        <div class="content">
+            <iframe width="310" height="200" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+            </iframe>
+            <h2>China warns againts exotic beauty spy traps</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum quisquam, distinctio repellat quia,
+                maxime repellendus optio
+            </p>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">2h</p>
+                <p1>China</p1>
+            </div>
+        </div>
+        <div class="content">
+            <iframe width="310" height="200" src="https://www.youtube.com/embed/LXrh2AJa8nU">
+            </iframe>
+            <h2>China warns againts exotic beauty spy traps</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum quisquam, distinctio repellat quia,
+                maxime repellendus optio
+            </p>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>Science And Environment</p1>
+            </div>
+        </div>
+    </div>
+    <hr>
+
+    <div class="display-3">
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>China</p1>
+            </div>
+        </div>
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>Bussiness</p1>
+            </div>
+        </div>
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>Africa</p1>
+            </div>
+        </div>
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>BBC SPORT</p1>
+            </div>
+        </div>
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>uk</p1>
+            </div>
+        </div>
+    </div>
+
+    <div class="display-3">
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>Assia</p1>
+            </div>
+        </div>
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>Canada</p1>
+            </div>
+        </div>
+        <div class="content-3">
+            <h3>Ukraine not rulling out poWs on downed Russian Plane</h3>
+            <div class="fonts">
+                <i class="fa-regular fa-clock" style="margin-right: 10px;"></i>
+                <p style="margin-right: 25px;">4h</p>
+                <p1>Russia</p1>
+            </div>
+        </div>
+    </div>
+
+
+    <h2 class="hr-text">Feactures and Analysis
+        <hr class="hr">
+    </h2>
+
+
+    <div class="feactures">
+        <img src="images/feacture-image.jpeg" alt="tan" class="feacture-image">
+        <div>
+            <div class="feactures-div-1">
+                <div class="watch-bbc">
+                    <i class="fa-solid fa-tv" style="margin-top: 5px;"></i>
+                    <h3>How to Watch</h3>
+                </div>
+                <h3>BBC World News Tv</h3>
+                <p>The latest global news,sport,weather and documentries</p>
+            </div>
+            <div class="feactures-div-1-1">
+                <div class="listen-bbc">
+                    <i class="fa-solid fa-volume-high" style="margin-top: 5px;"></i>
+                    <h3>Listen live</h3>
+                </div>
+                <h3>BBC World News Tv</h3>
+                <p>The latest global news,sport,weather and documentries</p>
+            </div>
+        </div>
+
+        <div class="feactures-div-2">
+            <iframe width="250" height="155" src="https://www.youtube.com/embed/LXrh2AJa8nU"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+
+        <div class="feactures-div-2">
+            <iframe width="250" height="155" src="https://www.youtube.com/embed/LXrh2AJa8nU"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+    </div>
+    <div class="feacture-row2">
+        <div class="feactures-div-2">
+            <iframe width="260" height="135" src="https://www.youtube.com/embed/LXrh2AJa8nU"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+        <div class="feactures-div-2">
+            <iframe width="260" height="135" src="https://www.youtube.com/embed/LXrh2AJa8nU"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+        <div class="feactures-div-2">
+            <iframe width="260" height="135" src="https://www.youtube.com/embed/LXrh2AJa8nU"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+    </div>
+
+    <h2 class="watched-hr-text">Most Watched
+        <hr class="watched-hr">
+    </h2>
+
+    <section style="display: flex;">
+        <div class="section-list">
+            <p>1</p>
+            <h3><i class="fa-solid fa-play"></i>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list">
+            <p>2</p>
+            <h3><i class="fa-solid fa-play"></i>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list">
+            <p>3</p>
+            <h3><i class="fa-solid fa-play"></i>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list">
+            <p>4</p>
+            <h3><i class="fa-solid fa-play"></i>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list">
+            <p>5</p>
+            <h3><i class="fa-solid fa-play"></i>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+    </section>
+
+
+
+    <h2 class="watched-hr-text">Also in News
+        <hr class="watched-hr">
+    </h2>
+    <div class="feactures" style="margin-bottom: 100px;">
+        <div>
+            <img src="images/ancient-img.jpeg" alt="tan" class="feacture-image">
+        </div>
+        <div>
+            <div style="display: flex;">
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/BxiSUhX-BH8"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/BxiSUhX-BH8"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/BxiSUhX-BH8"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+            </div>
+            <div style="display: flex; margin-top: 100px;">
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/BxiSUhX-BH8"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/BxiSUhX-BH8"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/BxiSUhX-BH8"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <h2 class="watched-hr-text">Israel-Gaza war
+        <hr class="watched-hr">
+    </h2>
+    <div class="section-Gaza-War">
+        <div class="feactures-section-6">
+            <iframe width="240" height="155" src="https://www.youtube.com/embed/qqR6UufZLwE"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+        <div class="feactures-section-6">
+            <iframe width="240" height="155" src="https://www.youtube.com/embed/qqR6UufZLwE"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+        <div class="feactures-section-6">
+            <iframe width="240" height="155" src="https://www.youtube.com/embed/qqR6UufZLwE"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+        <div class="feactures-section-6">
+            <iframe width="240" height="155" src="https://www.youtube.com/embed/qqR6UufZLwE"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+        <div class="feactures-section-6">
+            <iframe width="240" height="155" src="https://www.youtube.com/embed/qqR6UufZLwE"></iframe>
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+        </div>
+    </div>
+
+
+    <h2 class="watched-hr-text">Most Read
+        <hr class="watched-hr">
+    </h2>
+    <div class="row-1">
+        <div class="section-list-1">
+            <p>1</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list-2">
+            <p>2</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+    </div>
+    <div class="row-1">
+        <div class="section-list-1">
+            <p>3</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list-2">
+            <p>4</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+    </div>
+    <div class="row-1">
+        <div class="section-list-1">
+            <p>5</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list-2">
+            <p>6</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+    </div>
+    <div class="row-1">
+        <div class="section-list-1">
+            <p>7</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list-2">
+            <p>8</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+    </div>
+    <div class="row-1">
+        <div class="section-list-1">
+            <p>9</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+        <div class="section-list-2">
+            <p>10</p>
+            <h3>Lorem ipsum dolor sit amet consectetur are adipisicing elit.</h3>
+        </div>
+    </div>
+
+
+
+
+    <h2 class="watched-hr-text">Around The BBC
+        <hr class="watched-hr">
+    </h2>
+    <div class="feactures" style="margin-bottom: 100px;">
+        <div>
+            <img src="images/ancient-img.jpeg" alt="tan" class="feacture-image">
+        </div>
+        <div>
+            <div style="display: flex;">
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/lNaWTb2VaWs"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/lNaWTb2VaWs"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/lNaWTb2VaWs"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+            </div>
+            <div style="display: flex; margin-top: 100px;">
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/lNaWTb2VaWs"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/lNaWTb2VaWs"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+                <div class="feactures-section-6">
+                    <iframe width="250" height="155" src="https://www.youtube.com/embed/lNaWTb2VaWs"></iframe>
+                    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <h2 class="watched-hr-text">Find us here
+        <hr class="watched-hr">
+    </h2>
+    <div class="icons">
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <div class="border-1">
+            <div style="display: flex;">
+                <div>
+                    <div class="first-box">
+                        <i class="fa-solid fa-envelope"></i>
+                        <h2>News Daily</h2>
+                    </div>
+                    <div class="head-1">
+                        <h4>Get the news from BBC in your inbox each weekday in the morning</h4>
+                    </div>
+                </div>
+                <div>
+                    <div class="second-box">
+                        <i class="fa-solid fa-mobile"></i>
+                        <h2>News Apps</h2>
+                    </div>
+                    <div class="head-2">
+                        <h4>Get the news from BBC in your inbox each weekday in the morning</h4>
+                    </div>
+                </div>
+                <div class="third-box">
+                    <p>Email us at <span class="head-3">tanzilamazhar90@gmail.com</span></p>
+                    <p>Follow us at <span class="head-3">Have your stay on Twitter</span></p>
+                    <h4 class="head-3">Why you can trust BBC News</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <h2>Explore the BBC</h2>
+        <div class="footer-list">
+            <div>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Travel</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Culture</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Sport</a></li>
+                    <li><a href="#">Future</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Earth</a></li>
+                    <li><a href="#">Tv</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Reel</a></li>
+                    <li><a href="#">Weather</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="#">Worklife</a></li>
+                    <li><a href="#">Sounds</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="hr-footer">
+        <div class="footer-menue">
+            <p class="footer-terms">Terms of Use </p>
+            <p class="footer-terms">About the BBC</p>
+            <p class="footer-terms">Privacy Policy</p>
+            <p class="footer-terms">Cookies</p>
+            <p class="footer-terms">Accessibility Help</p>
+            <p class="footer-terms">Parental Guidance</p>
+            <p class="footer-terms">Contact the BBC</p>
+            <p class="footer-terms">BBC emails for you</p>
+            <p class="footer-terms">Do not share or sell my info</p>
+        </div>
+
+        <div class="Copyright">Copyright &copy; 2024 BBC.
+            <p> The BBC is not responsible for the content of external sites. Read about our approach to external
+                linking.</p>
+        </div>
+    </footer>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+
+</html>
